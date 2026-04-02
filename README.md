@@ -91,6 +91,6 @@ João Marcos Fierro e Grupo
 
 📄 Licença
 
-Fierro Software
+Fierro Softwares
 
 Este projeto é de uso acadêmico e livre para estudos.
