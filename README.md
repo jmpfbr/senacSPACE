@@ -2,6 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Status](https://img.shields.io/badge/Status-Concluído-green?style=for-the-badge)
 
 O **senacSPACE** é uma plataforma educacional desenvolvida em Django para gestão de informações, integrando módulos de clientes, pesquisadores, galeria de imagens e controle de produtos.
